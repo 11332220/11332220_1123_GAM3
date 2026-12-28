@@ -309,9 +309,54 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - "\u5716\u66F8\u9928"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5716\u66F8\u9928.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 5
+      debugIndex: 5
+      strings:
+      - "\u8CA9\u8CE3\u6A5F"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u8CA9\u8CE3\u6A5F.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 6
+      debugIndex: 6
+      strings:
+      - "\u56DE\u5BB6"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u56DE\u5BB6.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/GAM3_1123/Scenarios/GAM3_1123.xls:Texture
     type: 1
-    textLength: 144
+    textLength: 178
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 890418e26af6310498a207224285b29e, type: 3}
   - rows:
@@ -554,9 +599,19 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - Palemoonlight
+      - Palemoonlight
+      - Bgm
+      - Palemoonlight.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/GAM3_1123/Scenarios/GAM3_1123.xls:Sound
     type: 1
-    textLength: 37
+    textLength: 83
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 890418e26af6310498a207224285b29e, type: 3}
   - rows:
