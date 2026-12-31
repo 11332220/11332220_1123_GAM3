@@ -342,6 +342,21 @@ MonoBehaviour:
     - rowIndex: 6
       debugIndex: 6
       strings:
+      - "\u5A03\u5A03\u6A5F"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5A03\u5A03\u6A5F.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 7
+      debugIndex: 7
+      strings:
       - "\u56DE\u5BB6"
       - Bg
       - 
@@ -354,9 +369,39 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 8
+      debugIndex: 8
+      strings:
+      - "\u5154\u5154"
+      - Sprite
+      - 
+      - 
+      - 
+      - 
+      - .35
+      - 
+      - "Event/\u5154\u5154.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 9
+      debugIndex: 9
+      strings:
+      - CG
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - .85
+      - 
+      - CG.png
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/GAM3_1123/Scenarios/GAM3_1123.xls:Texture
     type: 1
-    textLength: 178
+    textLength: 229
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 890418e26af6310498a207224285b29e, type: 3}
   - rows:
