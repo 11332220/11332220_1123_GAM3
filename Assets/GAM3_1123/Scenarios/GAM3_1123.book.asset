@@ -61,6 +61,8 @@ MonoBehaviour:
       - 
       - 
       - "\u4ECA\u5929\u5929\u6C23\u771F\u597D\uFF01"
+      - 
+      - 11
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -76,6 +78,8 @@ MonoBehaviour:
       - 
       - 
       - "\u5C0D\u554A\uFF0C\u96E3\u5F97\u6709\u9019\u9EBC\u597D\u7684\u5929\u6C23"
+      - 
+      - 22
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -91,6 +95,8 @@ MonoBehaviour:
       - 
       - 
       - "\u90A3\u6211\u5011\u653E\u5B78\u8981\u4E0D\u8981\u51FA\u53BB\u73A9\uFF1F"
+      - 
+      - 33
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -106,6 +112,8 @@ MonoBehaviour:
       - 
       - 
       - "\u597D\u554A\uFF01\u4F60\u60F3\u53BB\u54EA\u88E1\uFF1F"
+      - 
+      - 44
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -121,6 +129,8 @@ MonoBehaviour:
       - 
       - 
       - "\u6211\u77E5\u9053\u5E7E\u500B\u5F88\u68D2\u7684\u5730\u65B9\uFF01"
+      - 
+      - 55
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -136,6 +146,8 @@ MonoBehaviour:
       - 
       - 
       - "\u4EC0\u9EBC\u4EC0\u9EBC\uFF1F\u5FEB\u544A\u8A34\u6211\uFF01"
+      - 
+      - 66
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -151,6 +163,8 @@ MonoBehaviour:
       - 
       - 
       - "\u563F\u563F\uFF0C\u5148\u4FDD\u5BC6\uFF01\u5230\u6642\u5019\u4F60\u5C31\u77E5\u9053\u4E86~"
+      - 
+      - 77
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -172,7 +186,9 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u554A!\u4F60\u53C8<size=+8>\u8CE3\u95DC\u5B50</size>"
+      - "\u54FC\uFF01\u4F60\u53C8<size=+8>\u8CE3\u95DC\u5B50</size>"
+      - 
+      - 88
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -198,6 +214,8 @@ MonoBehaviour:
       - 
       - 
       - "\u5C31\u4E0D\u80FD\u5148\u8AAA\u55CE\uFF1F"
+      - 
+      - 99
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -232,6 +250,8 @@ MonoBehaviour:
       - 
       - 
       - "\u54C8\u54C8\u54C8\uFF0C\u9019\u6A23\u624D\u6709\u9A5A\u559C\u54C7\uFF01"
+      - 
+      - 999
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -1591,6 +1611,21 @@ MonoBehaviour:
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 118
+      debugIndex: 119
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u7F8E\u597D\u7684\u653E\u5B78\u6642\u5149\u7D50\u675F~"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 119
       debugIndex: 126
       strings:
       - EndScenario
@@ -1599,7 +1634,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/GAM3_1123/Scenarios/GAM3_1123.xls:Start
     type: 1
-    textLength: 2664
+    textLength: 2695
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 890418e26af6310498a207224285b29e, type: 3}
     entityIndexTbl: 
@@ -2408,6 +2443,8 @@ MonoBehaviour:
       - 
       - 
       - "\u4ECA\u5929\u5929\u6C23\u771F\u597D\uFF01"
+      - 
+      - 11
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -2423,6 +2460,8 @@ MonoBehaviour:
       - 
       - 
       - "\u5C0D\u554A\uFF0C\u96E3\u5F97\u6709\u9019\u9EBC\u597D\u7684\u5929\u6C23"
+      - 
+      - 22
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -2438,6 +2477,8 @@ MonoBehaviour:
       - 
       - 
       - "\u90A3\u6211\u5011\u653E\u5B78\u8981\u4E0D\u8981\u51FA\u53BB\u73A9\uFF1F"
+      - 
+      - 33
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -2453,6 +2494,8 @@ MonoBehaviour:
       - 
       - 
       - "\u597D\u554A\uFF01\u4F60\u60F3\u53BB\u54EA\u88E1\uFF1F"
+      - 
+      - 44
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -2468,6 +2511,8 @@ MonoBehaviour:
       - 
       - 
       - "\u6211\u77E5\u9053\u5E7E\u500B\u5F88\u68D2\u7684\u5730\u65B9\uFF01"
+      - 
+      - 55
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -2483,6 +2528,8 @@ MonoBehaviour:
       - 
       - 
       - "\u4EC0\u9EBC\u4EC0\u9EBC\uFF1F\u5FEB\u544A\u8A34\u6211\uFF01"
+      - 
+      - 66
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -2498,6 +2545,8 @@ MonoBehaviour:
       - 
       - 
       - "\u563F\u563F\uFF0C\u5148\u4FDD\u5BC6\uFF01\u5230\u6642\u5019\u4F60\u5C31\u77E5\u9053\u4E86~"
+      - 
+      - 77
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -2519,7 +2568,9 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u554A!\u4F60\u53C8<size=+8>\u8CE3\u95DC\u5B50</size>"
+      - "\u54FC\uFF01\u4F60\u53C8<size=+8>\u8CE3\u95DC\u5B50</size>"
+      - 
+      - 88
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -2545,6 +2596,8 @@ MonoBehaviour:
       - 
       - 
       - "\u5C31\u4E0D\u80FD\u5148\u8AAA\u55CE\uFF1F"
+      - 
+      - 99
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -2579,6 +2632,8 @@ MonoBehaviour:
       - 
       - 
       - "\u54C8\u54C8\u54C8\uFF0C\u9019\u6A23\u624D\u6709\u9A5A\u559C\u54C7\uFF01"
+      - 
+      - 999
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -3945,8 +4000,17 @@ MonoBehaviour:
       debugInfo: 
     - rowIndex: 119
       debugIndex: 119
-      strings: []
-      isEmpty: 1
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u7F8E\u597D\u7684\u653E\u5B78\u6642\u5149\u7D50\u675F~"
+      isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 120
@@ -3994,6 +4058,6 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/GAM3_1123/Scenarios/GAM3_1123.xls:Start
     type: 1
-    textLength: 2664
+    textLength: 2695
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 890418e26af6310498a207224285b29e, type: 3}
